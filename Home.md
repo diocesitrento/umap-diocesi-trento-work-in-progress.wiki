@@ -3,19 +3,23 @@ Benvenuti sul WIKI per la raccolta dei dati
 
 Elenco delle tabelle Ethercalc in cui raccogliamo i dati:
 
-1) Luoghi di culto della Parrocchia di San Pietro 
+1) Luoghi di culto della Parrocchia di San Pietro
+ 
 Editabile online:  https://ethercalc.org/4mwomcjvof  
 formato CSV:       https://ethercalc.org/4mwomcjvof.csv
 
 2) Sedi delle Canoniche di Trento 
+
 Editabile online: https://ethercalc.org/drc17v8zqv  
 formato CSV:      https://ethercalc.org/drc17v8zqv.csv
 
 3) Luoghi di supporto e aiuto di Trento 
+
 Editabile online: https://ethercalc.org/ukqdevsjiw  
 formato CSV:      https://ethercalc.org/ukqdevsjiw.csv
 
 4) Luoghi della Cultura di Trento 
+
 Editabile online: https://ethercalc.org/x2m1ygng93u  
 formato CSV:      https://ethercalc.org/x2m1ygng93u.csv
 
