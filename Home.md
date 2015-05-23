@@ -1,19 +1,23 @@
 Benvenuti sul WIKI per la raccolta dei dati
 
 
-Elenco delle tabelle Ethercalc in cui raccogliamo i dati
+Elenco delle tabelle Ethercalc in cui raccogliamo i dati:
 
 1) Luoghi di culto della Parrocchia di San Pietro
-https://www.ethercalc.org/4mwomcjvof
+Editabile online:  https://ethercalc.org/4mwomcjvof
+formato CSV:       https://ethercalc.org/4mwomcjvof.csv
 
 2) Sedi delle Canoniche di Trento
-https://www.ethercalc.org/drc17v8zqv
+Editabile online: https://ethercalc.org/drc17v8zqv
+formato CSV:      https://ethercalc.org/drc17v8zqv.csv
 
 3) Luoghi di supporto e aiuto di Trento
-https://ethercalc.org/ukqdevsjiw
+Editabile online: https://ethercalc.org/ukqdevsjiw
+formato CSV:      https://ethercalc.org/ukqdevsjiw.csv
 
 4) Luoghi della Cultura di Trento
-https://ethercalc.org/x2m1ygng93u
+Editabile online: https://ethercalc.org/x2m1ygng93u
+formato CSV:      https://ethercalc.org/x2m1ygng93u.csv
 
 Questa è la Mappa UMAP in cui sono visualizzati i dati
 https://umap.openstreetmap.fr/it/map/umap-diocesi-trento-work-in-progress
