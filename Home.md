@@ -27,20 +27,19 @@ Questa è la Mappa UMAP in cui sono visualizzati i dati
 https://umap.openstreetmap.fr/it/map/umap-diocesi-trento-work-in-progress
 
 Per trovare le coordinate geografiche di un luogo si usa Open Street map, 
-eventualmente cercando sul Web il suo indirizzo ove mancante 
-(aggiungere il marker - il segnalino /il puntatore / quella cosa blu o rossa che segna i punti) 
-per avere maggiore precisione
+o si conosce esattamente dove è il posto e ci si sposta sopra il puntatore
+o si cerca il suo indirizzo ove mancante 
 
 https://www.openstreetmap.org/way/29310590#map=17/46.06508/11.12482&layers=Q
- 
+per far apparire il marcatore / marker/ il segnalino /il puntatore / quella cosa blu o rossa che segna i punti 
+sul menù di destra di OSM 
+si preme "condividi" 
+e si clicca su "includi il marcatore"
+a sto punto compare il marcatore blu e lo si sposta dove si vuole
+o si mette l'indirizzo a sinistra in alto e si vede che accade 
+
 Le coordinate di un punto indicato dal marker sono presenti nella URL (cioè in alto nell'indirizzo di quella pagina) nella forma latitudine/longitudine
 
-Oppure si può usare questo:
-
-http://www.apposta.biz/prove/geocoder.php
-è spiegato bene nella paroline in basso in evidenza
-si cerca il posto con il trova in alto a destra 
-e si copia lat/long
 
 
 Per maggiori dettagli, l'articolo di Napo
