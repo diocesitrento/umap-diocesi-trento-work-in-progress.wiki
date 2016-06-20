@@ -24,7 +24,7 @@ Editabile online: https://ethercalc.org/x2m1ygng93u
 formato CSV:      https://ethercalc.org/x2m1ygng93u.csv
 
 Questa è la Mappa UMAP in cui sono visualizzati i dati
-https://umap.openstreetmap.fr/it/map/umap-diocesi-trento-work-in-progress
+https://umap.openstreetmap.fr/en/map/attivita-nella-diocesi-trento-work-in-progress_40494
 
 Per trovare le coordinate geografiche di un luogo si usa Open Street map, 
 o si conosce esattamente dove è il posto e ci si sposta sopra il puntatore
